@@ -15,4 +15,16 @@ npm i -g yarn    # Install yarn package manager globally
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
 ```
 
+## Install modules needed for development
+```
+yarn add typescript @types/express @types/node -D
+yarn add concurrently nodemon -D 
+```
+
+## Initialize the typescript configuration file tsconfig.json
+```
+npx tsc --init
+```
+
+
 
