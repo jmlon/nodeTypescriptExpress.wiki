@@ -43,7 +43,17 @@ Go to menu `terminal` -> `Configure default build task` and choose `tsc: watch`.
 Then, go to `terminal` -> `Run build task` (or `Ctrl+Shift B`).  
 
 
-
+## Edit `package.json`
+Add the following entries to the `scripts` section to built, run and run in development mode the server.
+```
+...
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/index.js",
+    "dev": "concurrently \"npx tsc --watch\" \"nodemon -q dist/index.js\""
+  }
+...
+```
 
 
 
