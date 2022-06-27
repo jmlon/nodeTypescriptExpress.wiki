@@ -68,5 +68,11 @@ yarn run start
 ```
 
 
+# External links
+[How to set up TypeScript with Node.js and Express](https://blog.logrocket.com/how-to-set-up-node-typescript-express/)  
+[The Ultimate Guide to setting up Node.js with TypeScript and Express](https://ultimatecourses.com/blog/setup-typescript-nodejs-express)  
+[How to Use TypeScript With Your Node.js Project](https://www.makeuseof.com/nodejs-typescript-project/)  
+[yarn cli](https://classic.yarnpkg.com/en/docs/cli/)  
+[Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet/)  
 
 
