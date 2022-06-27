@@ -31,4 +31,13 @@ npx tsc --init
 yarn add dotenv express
 ```
 
+## Edit configurations in tsconfig.json
+```
+"target" : "es2020",   // your target JS version for compatibility of the compiled code
+"outDir" : "./dist",
+```
+
+
+
+
 
