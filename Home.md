@@ -38,6 +38,11 @@ yarn add dotenv express
 ```
 
 
+## VSCode build configuration
+Go to menu *terminal*, *Configure default build task* and choose `tsc: watch`.
+
+
+
 
 
 
