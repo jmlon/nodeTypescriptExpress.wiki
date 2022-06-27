@@ -26,5 +26,9 @@ yarn add concurrently nodemon -D
 npx tsc --init
 ```
 
+## Packages dependencies for minimal express projects
+```
+yarn add dotenv express
+```
 
 
