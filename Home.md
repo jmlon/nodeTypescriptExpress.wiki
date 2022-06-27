@@ -21,7 +21,7 @@ yarn add typescript @types/express @types/node -D
 yarn add concurrently nodemon -D 
 ```
 
-## Initialize the typescript configuration file tsconfig.json
+## Initialize the typescript configuration file `tsconfig.json`
 ```
 npx tsc --init
 ```
@@ -55,8 +55,17 @@ Add the following entries to the `scripts` section to built, run and run in deve
 ...
 ```
 
+## To run the server
 
+In development mode:
+```
+yarn run dev
+```
 
+In production mode:
+```
+yarn run start
+```
 
 
 
