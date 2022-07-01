@@ -3,21 +3,32 @@
 ## Adding dependencies
 |Command|Function|
 |--|--|
-|`yarn add mocha`          |Testing framework   |
-|`yarn add chai chai-http` |Assertion libraries |
+|`yarn add mocha @types/mocha -D`          |Testing framework   |
+|`yarn add chai chai-http @types/chai -D`  |Assertion libraries |
+|`yarn add ts-node -D`                     |For transpiling typescript files|
 
-## Create folder for test files
+## Create folder for test files and write tests
 ```
 mkdir tests
 ```
 
-## Write tests
+## Configure application test
+Edit the `scripts` section of `package.json`:
+```
+...
+  "scripts": {
+    "test": "mocha tests/*.ts --exit",
+    ...
+  }
+...
+```
+
 
 ## Run the tests
 
 
 ## References
 [Testing A Node/Express Application With Mocha & Chai](https://asciidev.medium.com/testing-a-node-express-application-with-mocha-chai-9592d41c0083)  
-
+[Test a Node RESTful API with Mocha and Chai](https://www.digitalocean.com/community/tutorials/test-a-node-restful-api-with-mocha-and-chai)  
 
 
