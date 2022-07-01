@@ -25,6 +25,9 @@ Edit the `scripts` section of `package.json`:
 
 
 ## Run the tests
+```
+yarn run test
+```
 
 
 ## References
