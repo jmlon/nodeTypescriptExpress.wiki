@@ -6,7 +6,6 @@
 |`yarn add mocha @types/mocha -D`          |Testing framework               |
 |`yarn add chai chai-http @types/chai -D`  |Assertion libraries             |
 |`yarn add ts-node -D`                     |For transpiling typescript files|
-|`yarn test`                               |Run the tests                   |
 
 ## Create folder for test files and write tests
 ```
