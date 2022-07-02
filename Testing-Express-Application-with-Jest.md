@@ -1,9 +1,11 @@
 
 
 # Installing the libraries
-```
-yarn add -D jest ts-jest @types/jest
-```
+| Libraries | Purpose |
+|--|--|
+|`yarn add -D jest @types/jest`|Jest library and its typescript types|
+|`yarn add -D ts-jest`         |Jest preprocessor to transpile typescript|
+|`yarn add -D supertest`       |For testing http web-services|
 
 # Create the `jest.config.ts` configuration
 ```
