@@ -1,6 +1,6 @@
 
 
-# Installing the library
+# Installing the libraries
 ```
 yarn add -D jest ts-jest @types/jest
 ```
@@ -25,6 +25,22 @@ const config: Config.InitialOptions = {
 export default config;
 ```
 
+# Define the test script in `package.json`
+```
+{
+  ...
+  "scripts": {
+    "test" : "jest",
+    ...
+  }
+  ...
+}
+```
+
+# Run Jest tests
+```
+yarn test
+```
 
 # Documentation
 [Jest Documentation](https://jestjs.io/docs/getting-started)  
