@@ -43,6 +43,10 @@ export default config;
 ```
 yarn test
 ```
+or also
+```
+npx jest
+```
 
 # Documentation
 [Jest Documentation](https://jestjs.io/docs/getting-started)  
