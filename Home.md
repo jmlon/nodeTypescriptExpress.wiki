@@ -60,12 +60,12 @@ Add the following entries to the `scripts` section to built, run and run in deve
 
 In development mode:
 ```
-yarn run dev
+yarn dev
 ```
 
 In production mode:
 ```
-yarn run start
+yarn start
 ```
 
 
