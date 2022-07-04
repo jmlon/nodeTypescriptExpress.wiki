@@ -28,7 +28,10 @@ Edit the `scripts` section of `package.json`:
 ```
 yarn test
 ```
-
+or also
+```
+npx mocha --require ts-node/register tests/*.ts
+```
 
 ## References
 [Testing A Node/Express Application With Mocha & Chai](https://asciidev.medium.com/testing-a-node-express-application-with-mocha-chai-9592d41c0083)  
