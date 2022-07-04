@@ -51,7 +51,7 @@ Add the following entries to the `scripts` section to built, run and run in deve
     "clean": "tsc --build --clean",
     "build": "tsc",
     "start": "tsc && node dist/src/server.js",
-    "dev": "concurrently \"npx tsc --watch\" \"nodemon -q dist/index.js\""
+    "dev": "concurrently \"tsc --watch\" \"nodemon -q dist/index.js\""
   }
 ...
 ```
