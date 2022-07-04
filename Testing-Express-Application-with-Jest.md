@@ -9,7 +9,7 @@
 
 # Create the `jest.config.ts` configuration
 ```
-jest --init
+npx jest --init
 ```
 
 Content of `jest.config.ts`:
@@ -32,7 +32,7 @@ export default config;
 {
   ...
   "scripts": {
-    "test" : "jest --detectOpenHandles",
+    "test" : "jest",
     ...
   }
   ...
