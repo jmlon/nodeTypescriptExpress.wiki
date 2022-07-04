@@ -48,8 +48,8 @@ Add the following entries to the `scripts` section to built, run and run in deve
 ```
 ...
   "scripts": {
-    "build": "npx tsc",
-    "start": "node dist/index.js",
+    "build": "tsc",
+    "start": "tsc && node dist/src/server.js",
     "dev": "concurrently \"npx tsc --watch\" \"nodemon -q dist/index.js\""
   }
 ...
