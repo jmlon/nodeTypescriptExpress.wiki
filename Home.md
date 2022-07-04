@@ -17,8 +17,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
 
 ## Install modules needed for development
 ```
-yarn add typescript @types/express @types/node -D
-yarn add concurrently nodemon -D 
+yarn add -D typescript @types/express @types/node
+yarn add -D concurrently nodemon
 ```
 
 ## Initialize the typescript configuration file `tsconfig.json`
