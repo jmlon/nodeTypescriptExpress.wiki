@@ -40,8 +40,8 @@ export default config;
 ```
 
 # Write the tests
-Test programs go in the folder `tests`.  
-Test files should be named `[ORIGINAL_FILE].test.ts`
+Test programs go in the folder `./tests`.  
+Test files should be named `./[SRC_FOLDER]/[SRC_FILE].test.ts`
 
 
 # Run Jest tests
